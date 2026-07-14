@@ -19,7 +19,7 @@ joinBtn.addEventListener("click", () => {
   landing.style.display = "none";
   meetingContainer.style.display = "block";
 
-  const domain = "meet.jit.si";
+  const domain = "meet.rdevelabs.biz.id";
   const options = {
     roomName: roomName,
     width: "100%",
