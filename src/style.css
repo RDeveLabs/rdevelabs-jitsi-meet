@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: #1a1a2e;
+  color: white;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+#app{
+  height: 100%;
+}
+
+#landing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 12px;
+}
+
+#landing input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 6px;
+  border: none;
+}
+
+#landing button {
+  padding: 10px 24px;
+  background: #4361ee;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#landing button:hover {
+  background: #3a0ca3;
+}
+
+#meetingContainer{
+  display: none;
+  height: 100%;
+}
